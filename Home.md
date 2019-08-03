@@ -3,7 +3,7 @@
 ### PROJECT 
 To develop machine learning models that can classify cosmic particles into gamma and hadron rays.
 
-## DATA'S ORIGIN AND THE SCIENCE BEHIND IT:
+### DATA'S ORIGIN AND THE SCIENCE BEHIND IT:
 
 -> Origin of data:
 
@@ -45,11 +45,11 @@ Machine learning algorithms are often categorized:
 1)Supervised Machine learning 
 2)Unsupervised Machine Learning
 
-# Supervised machine learning algorithms:
+#### Supervised machine learning algorithms:
 
 Apply what has been learned in the past to new data using labeled examples to predict future events. Starting from the analysis of a known training dataset, the learning algorithm produces an inferred function to make predictions about the output values. The system is able to provide targets for any new input after sufficient training. The learning algorithm can also compare its output with the correct, intended output and find errors in order to modify the model accordingly.
 
-# Unsupervised machine learning algorithms:
+#### Unsupervised machine learning algorithms:
 
 When the information used to train is neither classified nor labeled. Unsupervised learning studies how systems can infer a function to describe a hidden structure from unlabeled data. The system doesn’t figure out the right output, but it explores the data and can draw inferences from datasets to describe hidden structures from unlabeled data.
 
@@ -63,7 +63,7 @@ In this Project the role of machine learning is to classify the data obtained fr
  
 Data is represented in the form of some features / attributes of the event on the telescope mentioned below:
 
-# ATTRIBUTE INFORMATION
+#### ATTRIBUTE INFORMATION
 
 The following are the different attributes of the data:
 
@@ -113,10 +113,10 @@ Data Cleaning is a critical process for the success of any machine learning func
 References:
 https://www.youtube.com/playlist?list=PL5-da3qGB5ICCsgW1MxlZ0Hq8LL5U3u9y
 
-# ALGORITHMS USED TO MODEL THE DATA
+### ALGORITHMS USED TO MODEL THE DATA
 We implimented logistic regresstion and neural network algorithms on the dataset.
 
-# ACCURACY ACHIEVED ON THE APPLICATION OF THE ALGORITHMS
+### ACCURACY ACHIEVED ON THE APPLICATION OF THE ALGORITHMS
 The simple classification accuracy is not meaningful for this data, since classifying a background event as signal is worse than classifying a signal event as background. where the probability of accepting a background event as signal is below one of the following thresholds: 0.01, 0.02, 0.05, 0.1, 0.2 depending on the required quality of the sample of the accepted events for different experiments.
 
 Logistic-regression:\
@@ -139,4 +139,4 @@ https://www.youtube.com/watch?v=qhXZsFVxGKo&list=PLkDaE6sCZn6Hn0vK8co82zjQtt3T2N
 
 * MISCELLANEOUS
 
-# CONCLUSION
+### CONCLUSION
