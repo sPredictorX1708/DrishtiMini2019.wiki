@@ -131,8 +131,9 @@ for 0.5 Accuracy from scratch: 0.781554172650391
 * DATA CLEANING
 * APPLICATION OF THE ALGORITHM
 
-Neural network:
-When we are apply sigmoid activation function to neural function vanishing of the gradient is happening during back propagation if layers in neural more and get all output as same value.
+   Neural network:
+     When we are apply sigmoid activation function to neural function vanishing of the gradient is happening 
+     during back propagation if layers in neural more and get all output as same value.
 
 the following video link will explain total in detail about gradient vanishing:
 https://www.youtube.com/watch?v=qhXZsFVxGKo&list=PLkDaE6sCZn6Hn0vK8co82zjQtt3T2Nkqc&index=10
