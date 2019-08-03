@@ -131,6 +131,9 @@ for 0.5 Accuracy from scratch: 0.781554172650391
 * DATA CLEANING
 * APPLICATION OF THE ALGORITHM
 
+   Logistic:
+     when we are intializing the weights randomly the J vs ilteration graph is irregular.
+
    Neural network:
      When we are apply sigmoid activation function to neural function vanishing of the gradient is happening 
      during back propagation if layers in neural more and get all output as same value.
