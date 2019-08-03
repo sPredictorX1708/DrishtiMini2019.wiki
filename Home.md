@@ -116,6 +116,15 @@ https://www.youtube.com/playlist?list=PL5-da3qGB5ICCsgW1MxlZ0Hq8LL5U3u9y
 ### ALGORITHMS USED TO MODEL THE DATA
 We implimented logistic regresstion and neural network algorithms on the dataset.
 
+#### LOGISTIC REGRESSION
+
+Logistic regression models the probabilities for classification problems with two possible outcomes. It’s an extension of the linear regression model for classification problems.
+
+Instead of fitting a straight line or hyperplane, the logistic regression model uses the logistic function to squeeze the output of a linear equation between 0 and 1. The logistic function is defined as:
+
+                                 logistic(η)=1/(1+exp(−η))
+
+
 ### ACCURACY ACHIEVED ON THE APPLICATION OF THE ALGORITHMS
 The simple classification accuracy is not meaningful for this data, since classifying a background event as signal is worse than classifying a signal event as background. where the probability of accepting a background event as signal is below one of the following thresholds: 0.01, 0.02, 0.05, 0.1, 0.2 depending on the required quality of the sample of the accepted events for different experiments.
 
@@ -144,3 +153,4 @@ for 0.5 Accuracy from scratch: 0.781554172650391
 * MISCELLANEOUS
 
 ### CONCLUSION
+### REFERENCES
