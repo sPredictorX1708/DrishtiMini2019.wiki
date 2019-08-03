@@ -37,11 +37,33 @@ Our objective is to train different machine learing models on this data and try 
 
 ### WHAT IS MACHINE LEARNING ?
 
+Machine learning is an application of artificial intelligence (AI) that provides systems the ability to automatically learn and improve from experience without being explicitly programmed. Machine learning focuses on the development of computer programs that can access data and use it learn for themselves.
+
+The process of learning begins with observations or data, such as examples, direct experience, or instruction, in order to look for patterns in data and make better decisions in the future based on the examples that we provide. The primary aim is to allow the computers learn automatically without human intervention or assistance and adjust actions accordingly.
+
+Machine learning algorithms are often categorized:
+1)Supervised Machine learning 
+2)Unsupervised Machine Learning
+
+# Supervised machine learning algorithms:
+
+Apply what has been learned in the past to new data using labeled examples to predict future events. Starting from the analysis of a known training dataset, the learning algorithm produces an inferred function to make predictions about the output values. The system is able to provide targets for any new input after sufficient training. The learning algorithm can also compare its output with the correct, intended output and find errors in order to modify the model accordingly.
+
+# Unsupervised machine learning algorithms:
+
+When the information used to train is neither classified nor labeled. Unsupervised learning studies how systems can infer a function to describe a hidden structure from unlabeled data. The system doesn’t figure out the right output, but it explores the data and can draw inferences from datasets to describe hidden structures from unlabeled data.
+
+In our project we are using Supervised machine learning algorithm to classify the data.
+
 ### WHAT IS ROLE OF MACHINE LEARNING IN THIS PROJECT?
+
+In this Project the role of machine learning is to classify the data obtained from the Cherenkov Telescope which give data for both gamma ray and hadron ray events.For the we are using Different type of algorithms like Logistic,Neural,SVM,etc.. which fall under category of Supervised learning. 
 
 ### HOW DATA IS REPRESENTED?
  
-### ATTRIBUTE INFORMATION
+Data is represented in the form of some features / attributes of the event on the telescope mentioned below:
+
+# ATTRIBUTE INFORMATION
 
 The following are the different attributes of the data:
 
@@ -57,7 +79,8 @@ The following are the different attributes of the data:
 10. fDist: continuous # distance from origin to center of ellipse [mm]
 11. class: g,h # gamma (signal), hadron (background) 
 
-# DATA CLEANING 
+### DATA CLEANING 
+
 The main aim of Data Cleaning is to identify and remove errors & duplicate data, in order to create a reliable dataset. This improves the quality of the training data for analytics and enables accurate decision-making.Needless to say, data cleansing is a time-consuming process and most data scientists spend an enormous amount of time in enhancing the quality of the data. However, there are various methods to identify and classify data for data cleansing.
 
 Data Cleaning consists of two basic stages, first is error identification and second is error solving. For any data cleaning activity, the first step is to identify the anomalies.
