@@ -33,7 +33,7 @@ Typically, the image of a shower after some pre-processing is an elongated clust
 The characteristic parameters of this ellipse (often called Hillas parameters) are among the image parameters that can be used for 
 discrimination. The energy depositions are typically asymmetric along the major axis, and this asymmetry can also be used in discrimination.
 
-Our objective is to train different machine learing models on this data and try to find the best model for hadron-gamma clasiffication.
+Our objective is to train different machine learing models on this data and try to find the best model for hadron-gamma classification.
 
 ### WHAT IS MACHINE LEARNING ?
 
@@ -93,19 +93,19 @@ These are some of the issues we faced while cleaning the data :
 3.Alphabetical strings
 4.Special characters
 
-The data we recived containained missing values along with strings randomly inserted into columns that one would expect to have contained only numeric values. So it was essential 
+The data we received contained missing values along with strings randomly inserted into columns that one would expect to have contained only numeric values. So it was essential 
 for us to first clean the data before we could run any model on it. We first located the said stings in the data by running 2 seperate 'for' loops through the features and the
 target columns respectively. 
 
-If a row contained any string in any of the 'features' columns, we droped it. We found positions of the said rows by running a loop that individually checked 
+If a row contained any string in any of the 'features' columns, we dropped it. We found positions of the said rows by running a loop that individually checked 
 
-each element of a column and stored the outliers. For the target column however we can't use the same code as it already consisted of strings. So our approch was to find any string 
+each element of a column and stored the outliers. For the target column however we can't use the same code as it already consisted of strings. So our approach was to find any string 
 
 that didn't match either 'h' or 'g', as these were what the values were supposed to be. The outliers found in this loop were added to the previous list, finally giving us a list containing all outliers. All the rows stored in this list were latter dropped.
 
 For missing values first store the index of the data in one array and us fillna function in pandas to fill the the empty spaces with mean/median/mode of the respectively colomns or drop the row of missing value using dropna function.
 
-to remove alphabetical strings we can use is.alpha() or is.alnum() and store the data index.drop the index values.we can do in another way by defineing a function it type cast r]the number if it changes then it return True if its show value error the return False and drop the false rows.
+to remove alphabetical strings we can use is.alpha() or is.alnum() and store the data index.drop the index values.we can do in another way by defining a function it type cast r]the number if it changes then it return True if its show value error the return False and drop the false rows.
  
 Conclusion:
 Data Cleaning is a critical process for the success of any machine learning function. For most machine learning projects, about 80 percent of the effort is spent on data cleaning. 
@@ -114,16 +114,18 @@ References:
 https://www.youtube.com/playlist?list=PL5-da3qGB5ICCsgW1MxlZ0Hq8LL5U3u9y
 
 ### ALGORITHMS USED TO MODEL THE DATA
-We implimented logistic regresstion and neural network algorithms on the dataset.
+We implemented logistic regression and neural network algorithms on the dataset.
 
 #### LOGISTIC REGRESSION
 
-Logistic regression models the probabilities for classification problems with two possible outcomes. It’s an extension of the linear regression model for classification problems.
-
-Instead of fitting a straight line or hyperplane, the logistic regression model uses the logistic function to squeeze the output of a linear equation between 0 and 1. The logistic function is defined as:
+Logistic regression is used for classifying categorical data. It’s an extension of the linear regression model for classification problems. It makes use of an activation function called the sigmoid activation function. Instead of fitting a straight line or hyperplane, the logistic regression model uses the logistic function to squeeze the output of a linear equation between 0 and 1. The logistic function is defined as:
 
                                  logistic(η)=1/(1+exp(−η))
+This model relies on the cross entropy loss function to find the cost. The parameters of the model (thetas and biases) are updated using gradient descent.
 
+#### NEURAL NETWORK
+
+A neural network is a machine learning algorithm that mimics the human brain. This algorithm is designed to find patterns in the data. The data is fed to it in the form of a matrix containing numeric values. The network, in its simplest form consists of one input, one output and desired number of hidden layers. Each layer contains several nodes. These nodes act like neurons in the human brain. All the nodes of a layer are connected to all nodes to the previous layer. These connections are called weights. Each hidden layer has its own input and output weights. These weights are adjusted as the network trains. The algorithm used to modify them is called gradient descent. For every iteration of training the neural network performs forward propagation followed by backward propagation followed by updating weights. The network calculates the cross entropy loss for each iteration. This loss function defines how far our prediction is from the actual values. These networks always strives for a lower loss. After several iterations, our network becomes capable of classifying the data with high accuracy as its weights are now optimized.    
 
 ### ACCURACY ACHIEVED ON THE APPLICATION OF THE ALGORITHMS
 The simple classification accuracy is not meaningful for this data, since classifying a background event as signal is worse than classifying a signal event as background. where the probability of accepting a background event as signal is below one of the following thresholds: 0.01, 0.02, 0.05, 0.1, 0.2 depending on the required quality of the sample of the accepted events for different experiments.
@@ -135,13 +137,20 @@ for 0.05 Accuracy from scratch: 0.3965214616243817\
 for 0.1 Accuracy from scratch: 0.4573161002074358\
 for 0.2 Accuracy from scratch: 0.565980532950375\
 for 0.5 Accuracy from scratch: 0.781554172650391
+
+Neural-network:\
+For a threshold set based on the mean of the output the accuracies for the training and validation were : 64.7890% and 63.5677% respectively  
+ 
 ### ISSUES FACED DURING:
+
 * OBTAINING THE DATA
+We had to initially spend some time finding the data we needed to work on. We finally got our data from the following link: [MAGIC TELESCOPE](https://archive.ics.uci.edu/ml/datasets/magic+gamma+telescope)
+
 * DATA CLEANING
 * APPLICATION OF THE ALGORITHM
 
    Logistic:
-     when we are intializing the weights randomly the J vs ilteration graph is irregular.
+     when we are initializing the weights randomly the J vs iteration graph is irregular.
 
    Neural network:
      When we are apply sigmoid activation function to neural function vanishing of the gradient is happening 
@@ -149,8 +158,3 @@ for 0.5 Accuracy from scratch: 0.781554172650391
 
      the following video link will explain total in detail about gradient vanishing:
      https://www.youtube.com/watch?v=qhXZsFVxGKo&list=PLkDaE6sCZn6Hn0vK8co82zjQtt3T2Nkqc&index=10
-
-* MISCELLANEOUS
-
-### CONCLUSION
-### REFERENCES
