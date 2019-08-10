@@ -78,29 +78,35 @@ The simple classification accuracy is not meaningful for this data, since classi
 
 Logistic regression:
 
-for 0.01 Accuracy from scratch:  0.357906494335407673
-for 0.02 Accuracy from scratch:  0.3636508696345939
-for 0.05 Accuracy from scratch:  0.3965214616243817
-for 0.1  Accuracy from scratch:  0.4573161002074358
-for 0.2  Accuracy from scratch:  0.565980532950375
-for 0.5  Accuracy from scratch:  0.781554172650391
+Accuracy for the given threshold
+> for 0.01 :  0.357906494335407673
 
-Neural-network:
+> for 0.02 :  0.3636508696345939
+
+> for 0.05 :  0.3965214616243817
+
+> for 0.1  :  0.4573161002074358
+
+> for 0.2  :  0.565980532950375
+
+> for 0.5  :  0.781554172650391
+
+Neural network:
 
 For a threshold set based on the mean of the output, the accuracies for the training and validation were : 64.7890% and 63.5677% respectively  
  
 ### ISSUES FACED DURING:
 
-* OBTAINING THE DATA
+* OBTAINING THE DATA:
 We had to initially spend some time finding the data we needed to work on. We finally got our data from the following link: [MAGIC TELESCOPE](https://archive.ics.uci.edu/ml/datasets/magic+gamma+telescope)
  
-* DATA CLEANING
+* DATA CLEANING:
 At various stages of our project we discovered that the data that we had previously believed to be clean did in fact contain some errors. Most of our time was spent finding and removing these errors.
 
 * APPLICATION OF THE ALGORITHM
 
-   Logistic:
+   * Logistic:
      When we were initializing the weights randomly the Cost vs iteration graph was becoming irregular.
 
-   Neural network:
+   * Neural network:
      When we were applying Sigmoid activation function the [vanishing of the gradient](https://www.youtube.com/watch?v=qhXZsFVxGKo&list=PLkDaE6sCZn6Hn0vK8co82zjQtt3T2Nkqc&index=10) was happening during back propagation if layers in neural more and get all output as same value.
